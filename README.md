@@ -181,15 +181,7 @@ Latent files are saved in safetensors format with:
 
 All dependencies are included in standard ComfyUI installations.
 
-## License
-
-[Your chosen license - e.g., MIT, GPL-3.0, etc.]
-
 ## Credits
-
-This package merges functionality from:
-- [yafs-just-save](https://github.com/AyoKeito/yafs-just-save) - WEBP saving with custom filenames
-- [yafs-comfy-latent-nodes](https://github.com/AyoKeito/yafs-comfy-latent-nodes) - Latent I/O with custom paths
 
 Original inspirations:
 - WEBP implementation inspired by [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui)
